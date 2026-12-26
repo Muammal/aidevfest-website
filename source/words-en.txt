@@ -274,3 +274,4 @@
 دز الرسالة	Send message
 © مهرجان مطوري الذكاء الاصطناعي. كل الحقوق محفوظة.	© AI Developers Festival. All rights reserved.
 القائمة	Menu
+تيليگرام	Telegram

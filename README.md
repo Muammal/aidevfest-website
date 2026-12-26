@@ -10,7 +10,7 @@
 
 The website of the AI Developers Festival in Iraq. Arabic is the default language, and every page has an English version.
 
-[Instagram](https://www.instagram.com/aidevfest/) · [LinkedIn](https://www.linkedin.com/company/aidevfest/)
+[Instagram](https://www.instagram.com/aidevfest/) · [LinkedIn](https://www.linkedin.com/company/aidevfest/) · [Telegram](https://t.me/AiDevFest)
 
 ## What is here
 
