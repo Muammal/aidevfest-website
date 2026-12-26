@@ -1,0 +1,9 @@
+/* AI DevFest: colours and type, from brand/tokens.css. Fonts are smaller web copies of the same files. */
+@font-face { font-family: "Lalezar"; src: url("fonts/lalezar-ar.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Lalezar"; src: url("fonts/lalezar-la.woff2") format("woff2"); font-display: swap; unicode-range: U+0041-007E; }
+@font-face { font-family: "Alexandria"; src: url("fonts/alexandria-ar.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: "Alexandria"; src: url("fonts/alexandria-la.woff2") format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0041-007E; }
+:root {
+  --ink: #070A16; --deep: #0E1846; --dusk: #1D33A8; --haze: #7F96D9; --sky: #AFC2FF; --mist: #D8E0F2; --paper: #F2F0EA;
+  --font-head: "Lalezar", sans-serif; --font-body: "Alexandria", sans-serif;
+}

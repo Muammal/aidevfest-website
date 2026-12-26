@@ -1,0 +1,275 @@
+جلسة حوارية بمهرجان 2026: الذكاء الاصطناعي في التعليم، ومنو چان على المسرح.	Panel discussion at the 2026 festival: AI in education, and who was on stage.
+مهرجان مطوري الذكاء الاصطناعي، الصفحة الرئيسية	AI DevFest, home page
+صفحات الموقع	Site pages
+الصفوف الأولى بقاعة جامعة الفارابي، والمسرح بصفّها	The front rows of the hall at Al-Farabi University, with the stage beside them
+د. رغد الشابندر	Dr. Raghad Al-Shabandar
+د. ضياء جاسم	Dr. Dhiya Jasim
+د. أياد مراد الطخاخ	Dr. Ayad Murad Al-Takhakh
+د. وجدي صادق	Dr. Wajdi Sadiq
+د. مازن الحكيم	Dr. Mazin Al-Hakeem
+جلسة: الذكاء الاصطناعي في التعليم | مهرجان مطوري الذكاء الاصطناعي	Panel: AI in Education | AI DevFest
+روح للمحتوى	Skip to content
+السنوات	Years
+المتحدثين	Speakers
+الشركاء	Partners
+المؤسسين	Founders
+الذكاء الاصطناعي في التعليم	AI in Education
+جلسة حوارية	Panel discussion
+بمهرجان 2026	at the 2026 festival
+،	,
+، من 10:30 إلى 11:30 الصبح.	, from 10:30 to 11:30 in the morning.
+منو چان على المسرح؟	Who was on stage?
+رئيسة المركز الوطني للذكاء الاصطناعي	Head of the National Center for Artificial Intelligence
+عميد كلية الذكاء الاصطناعي، جامعة بغداد	Dean of the College of Artificial Intelligence, University of Baghdad
+عميد كلية الهندسة، جامعة النهرين	Dean of the College of Engineering, Al-Nahrain University
+رئيس قسم هندسة الذكاء الاصطناعي والإنسان الآلي، جامعة النهرين	Head of the AI and Robotics Engineering Department, Al-Nahrain University
+محاور الجلسة، ومساعد رئيس جامعة الفارابي للشؤون العلمية	Session moderator, and Assistant President of Al-Farabi University for Scientific Affairs
+وراها چانت ورشة.	A workshop came next.
+النماذج اللغوية الضخمة في الإنتاج	Large Language Models in Production
+إنستغرام	Instagram
+لينكدإن	LinkedIn
+ورشة عبدالباقي ضياء بمهرجان 2026: شلون النموذج اللغوي يتوقّع الكلمة الجاية، ومنين يتعلّم.	Abdulbaqi Dhiya's workshop at the 2026 festival: how a language model predicts the next word, and where it learns.
+عبدالباقي ضياء	Abdulbaqi Dhiya
+المتحدث من ورا، يشرح شريحة عن قراءة الجملة كلمة كلمة	The speaker from behind, explaining a slide about reading a sentence word by word
+المتحدث يمشي گدام شاشة مكتوب عليها: نصوص هواية	The speaker walking in front of a screen that says: a lot of text
+ورشة: مقدمة إلى النماذج اللغوية الضخمة | مهرجان مطوري الذكاء الاصطناعي	Workshop: Introduction to Large Language Models | AI DevFest
+مقدمة إلى النماذج اللغوية الضخمة	Introduction to Large Language Models
+ورشة	Workshop
+، من 9:30 إلى 10:30 الصبح.	, from 9:30 to 10:30 in the morning.
+وقّف الحركة	Stop motion
+علي راح ياكل شنو؟	What will Ali eat?
+عقلك كمّل الجملة وحده، والنموذج يسوي نفس الشي. هاي الكلمات والنسب من شريحة الورشة: كل ما تكبر النسبة، تزيد فرصة الكلمة.	Your mind finished the sentence by itself, and the model does the same. These words and percentages are from the workshop slide: the higher the percentage, the better the word's chance.
+تفاحة	An apple
+شاورمة	Shawarma
+هوت دوگ	A hot dog
+پيتزا	Pizza
+دونات	A donut
+النموذج ما عنده خبرة حياتية. شاف جمل هواية ناقصة، وتدرّب يخمّن الكلمة المفقودة، لحد ما صار شاطر بيها.	The model has no life experience. It saw many incomplete sentences and practised guessing the missing word until it became good at it.
+ليش النماذج القديمة تتعثّر؟	Why did older models struggle?
+قبل النماذج الحالية، چانت الشبكات المتكررة	Before today's models, recurrent neural networks
+تقرأ الجملة كلمة كلمة. الورشة وگفت على مشاكلها:	read a sentence word by word. The workshop looked at their problems:
+تنسى	They forget
+من تطول الجملة، يضيع أولها.	When a sentence gets long, its beginning is lost.
+تتعب بالتعلّم	They learn with difficulty
+إشارة التصحيح تضعف كل ما ترجع لورا.	The correction signal gets weaker the further back it travels.
+بطيئة	They are slow
+لازم تخلّص كلمة حتى تبدي باللي بعدها.	They must finish one word before starting the next.
+ما تفهم السياق	They miss the context
+«علي يلعب كرة القدم» تشوفها أربع كلمات، وحدة ورا وحدة.	They see “Ali plays football” only as separate words, one after another.
+ومنين يتعلّم؟	Where does it learn?
+من نصوص هواية: الإنترنت، والكتب، وكتابات الناس. ومن الأمثلة اللي انعرضت مشروع غوتنبرغ، مكتبة كتب مجانية.	From a lot of text: the internet, books and what people write. One example shown was Project Gutenberg, a free library of books.
+بس الكمبيوتر ما يقرأ	But a computer can't read
+أول شي يتقطّع النص لأجزاء صغيرة اسمها	First, the text is cut into small pieces called
+، وبعدها كل جزء ياخذ رقم يمثّله. هيچ جملة مثل هاي تصير أربع أجزاء:	, then each piece gets a number that represents it. That way, a phrase like this one becomes four pieces:
+مهرجان	Artificial
+مطوري	Intelligence
+الذكاء	Developers
+الاصطناعي	Festival
+وراها چانت جلسة حوارية.	A panel discussion came next.
+ورشة يوسف الصفار بمهرجان 2026: من نموذج يحچي إلى تطبيق حقيقي يشتغل.	Yousif Al-Saffar's workshop at the 2026 festival: from a model that talks to a real, working application.
+يوسف الصفار	Yousif Al-Saffar
+المتحدث گدام شاشة عنوانها: شنو هي المتجهات، وليش مهمة؟	The speaker in front of a screen titled: What are vectors, and why do they matter?
+المتحدث من ورا، يشرح رسم البحث بين المتجهات	The speaker from behind, explaining a diagram of searching between vectors
+صورة قريبة لمعالج، تبيّن آلاف الدوائر الصغيرة	A close view of a processor, showing thousands of tiny circuits
+ورشة: النماذج اللغوية الضخمة في الإنتاج | مهرجان مطوري الذكاء الاصطناعي	Workshop: Large Language Models in Production | AI DevFest
+، من 12:00 إلى 1:00 الظهر.	, from 12:00 to 1:00 in the afternoon.
+شلون يعرف معلومات شركتك؟	How does it know about your company?
+الطريقة اسمها	The method is called
+: قبل لا يجاوب، يدوّر.	: before it answers, it searches.
+السؤال يصير أرقام	The question becomes numbers
+نموذج يحوّل الكلام إلى قائمة أرقام تمثّل معناه.	A model turns the words into a list of numbers that represents their meaning.
+الأرقام تتقارن	The numbers are compared
+النظام يقيس شگد السؤال قريب من كل مقطع مخزون عنده.	The system measures how close the question is to every passage it has stored.
+الأقرب يطلع أول	The closest comes first
+ياخذ المقاطع اللي معناها أقرب للسؤال.	It takes the passages whose meaning is closest to the question.
+النموذج يجاوب منها	The model answers from them
+فيعتمد على معلوماتك، مو بس على اللي تعلّمه قبل.	So it relies on your information, not only on what it learned before.
+صورة حقيقية من قريب لمعالج	A real close-up of a
+، واحد من المعالجات اللي تتدرّب وتشتغل عليها النماذج.	, one of the processors that models are trained and run on.
+من نموذج يحچي، لنموذج يشتغل	From a model that talks to a model that works
+أكثر من نموذج	More than one model
+بدل نموذج واحد لكل شي، عدة نماذج تتعاون.	Instead of one model for everything, several models work together.
+يستخدم أدوات	It uses tools
+يتصل بخدمات خارجية، مثلاً يفتح طلب شغل بـ	It connects to outside services, for example to open a ticket in
+أو يوصل لخدمة دفع.	or reach a payment service.
+جوابه ينفحص	Its answers are checked
+يتدرّب على أجوبة تنفحص، وياخذ مكافأة على الصحيح منها.	It trains on answers that can be checked, and is rewarded for the correct ones.
+أدوات انشرحت قبل المهرجان	Tools explained before the festival
+مكتبة مفتوحة المصدر تربط النموذج ويا بياناتك وقواعدها وخدماتها. كل خطوة تسلّم اللي بعدها، وتگدر تبني بيها وكيل يقرر شنو يسوي وأي أداة يستخدم.	An open-source library that connects a model to your data, databases and services. Each step hands over to the next, and you can use it to build an agent that decides what to do and which tool to use.
+منصة يتشارك بيها المطورين النماذج والبيانات. تجرّب النموذج من المتصفح، وتنزّله، وتستخدمه بتطبيقك.	A platform where developers share models and data. You can try a model in the browser, download it and use it in your app.
+الذكاء الاصطناعي في القطاع الخاص	AI in the Private Sector
+جلسة حوارية بمهرجان 2026: الذكاء الاصطناعي في القطاع الخاص، ومنو چان على المسرح.	Panel discussion at the 2026 festival: AI in the private sector, and who was on stage.
+القاعة مليانة بمهرجان 2026، والمسرح على اليمين	A full hall at the 2026 festival, with the stage on the right
+محمد العزاوي	Mohammed Al-Azzawi
+أحمد الحنكاوي	Ahmed Al-Hankawi
+أحمد كريم	Ahmed Kareem
+طه زيد البياتي	Taha Zaid Al-Bayati
+عبدالرحمن فيصل	Abdulrahman Faisal
+جلسة: الذكاء الاصطناعي في القطاع الخاص | مهرجان مطوري الذكاء الاصطناعي	Panel: AI in the Private Sector | AI DevFest
+، من 1:00 إلى 2:00 الظهر.	, from 1:00 to 2:00 in the afternoon.
+مؤسس منصة حنكة	Founder of the Hinka platform
+، ومقرر اللجنة الوطنية للتحكيم في	, and Rapporteur of the National Committee for Arbitration at
+محاور الجلسة،	Session moderator,
+وبعدها انفتح معرض المشاريع.	After it, the project exhibition opened.
+ارجع لمهرجان 2026	Back to the 2026 festival
+أول مهرجان لمطوري الذكاء الاصطناعي بالعراق، 4/4/2026 بجامعة الفارابي: ورشتين وجلستين حواريتين ومعرض مشاريع.	Iraq's first festival for AI developers, 4/4/2026 at Al-Farabi University: two workshops, two panel discussions and a project exhibition.
+الجمهور بقاعة جامعة الفارابي، يباوع على المسرح بمهرجان 2026	The audience in the hall at Al-Farabi University, watching the stage at the 2026 festival
+روبوتين گدام مسرح مهرجان 2026، واحد يمشي على رجلين وواحد على أربعة	Two robots in front of the stage at the 2026 festival, one walking on two legs and one on four
+الجمهور من ورا، يباوع على المسرح	The audience from behind, watching the stage
+متحدث يمشي گدام شاشة مكتوب عليها: نصوص هواية	A speaker walking in front of a screen that says: a lot of text
+كلب آلي يتمشى بالقاعة	A robot dog walking through the hall
+صورة الختام	The closing photo
+كل اللي بقوا لنهاية مهرجان 2026، واگفين سوا على المسرح	Everyone who stayed to the end of the 2026 festival, standing together on the stage
+مهرجان 2026 | مهرجان مطوري الذكاء الاصطناعي	The 2026 Festival | AI DevFest
+مهرجان 2026	The 2026 festival
+، قاعة المؤتمرات بجامعة الفارابي ببغداد. أول مهرجان لمطوري الذكاء الاصطناعي بالعراق.	, the conference hall at Al-Farabi University in Baghdad. Iraq's first festival for AI developers.
+من 25 جامعة، لقاعة وحدة	From 25 universities to one hall
+أساتذة وطلاب ومختصين اجوا من 25 جامعة عراقية. نظّموه المؤسسين ويا 29 متطوع، بالتنسيق ويا المركز الوطني للذكاء الاصطناعي.	Professors, students and specialists came from 25 Iraqi universities. The founders organised it with 29 volunteers, in coordination with the National Center for Artificial Intelligence.
+بدا الصبح بالنشيد الوطني، وقراءة الفاتحة على أرواح الشهداء، وكلمة رئيس جامعة الفارابي.	The morning began with the national anthem, a reading of Al-Fatiha for the souls of the martyrs, and a speech by the president of Al-Farabi University.
+تعرّف على اللي نظّموه	Meet the organisers
+ورشتين، وجلستين، ومعرض	Two workshops, two panels and an exhibition
+جدول اليوم مثل ما انّشر. افتح أي وحدة وشوف منو حچى.	The day's schedule as it was published. Open any session to see who spoke.
+تسجيل الحضور	Registration
+استراحة الفطور والگهوة	Breakfast and coffee break
+المساحة المفتوحة: معرض مشاريع، وفعاليات، وهدايا	Open space: project exhibition, activities and gifts
+هيچ چانت القاعة	This is how the hall looked
+الكل يباوع على المسرح.	Everyone watching the stage.
+ورشة: منين يتعلّم النموذج؟	Workshop: where does the model learn?
+وواحد من الضيوف.	And one of the guests.
+موضوع السنة: النماذج اللغوية	The year's theme: language models
+المهرجان حچى عنها من عين المطوّر: شلون تنبني؟ شلون تتدرّب؟ وشلون يصير بيها منتج يشتغل؟	The festival looked at them through a developer's eyes: how are they built? How are they trained? And how do they become a working product?
+الكلام النظري أقل، والبناء أكثر.	Less theory, more building.
+وبالأخير، المعرض	And finally, the exhibition
+طلاب عرضوا مشاريعهم بالذكاء الاصطناعي والروبوتات على الأساتذة وناس الشركات.	Students showed their AI and robotics projects to professors and people from companies.
+هاليوم ما صار وحده.	This day didn't happen on its own.
+شوف منو وگف ويا المهرجان	See who supported the festival
+مهرجان مطوري الذكاء الاصطناعي 2027.	AI Developers Festival 2027.
+روبوت من روبوتات الفضاء يباوع حواليه، ووراه سما مليانة نجوم	A space robot looking around, with a sky full of stars behind it
+مهرجان 2027 | مهرجان مطوري الذكاء الاصطناعي	The 2027 Festival | AI DevFest
+مهرجان 2027	The 2027 festival
+شوف مهرجان 2026	See the 2026 festival
+ثلاثة أسّسوا مهرجان مطوري الذكاء الاصطناعي.	Three people founded the AI Developers Festival.
+الأرض بالليل، وأضوية الشرق الأوسط ظاهرة عليها	Earth at night, with the lights of the Middle East showing
+مؤمل عباس فاضل	Muammal Abbas Fadhil
+محمد نافع ناظم	Mohammed Nafi Nazim
+أيهم حامد نافع	Ayham Hamed Nafi
+صورة جماعية لمنظمين ومتطوعين بقاعة مهرجان 2026	Group photo of organisers and volunteers in the hall of the 2026 festival
+المؤسسين | مهرجان مطوري الذكاء الاصطناعي	Founders | AI DevFest
+ثلاثة بدوها	Three people started it
+مؤسس ومنظّم	Founder and organiser
+29 متطوع	29 volunteers
+اشتغلوا حتى يصير المهرجان.	They worked to make the festival happen.
+تعرّف على المتطوعين	Meet the volunteers
+شوف شلون چان اليوم	See how the day went
+مكان يجمع اللي يتعلّم، واللي يصنع، واللي عنده سؤال.	A place for people who learn, people who build and people with a question.
+الجمهور والضيوف بالصفوف الأولى بمهرجان 2026	The audience and guests in the front rows at the 2026 festival
+خمس متحدثين بجلسة الذكاء الاصطناعي في القطاع الخاص، والجمهور گدامهم	Five speakers at the AI in the private sector panel, with the audience in front of them
+متحدث يأشّر على رسمة شبكة على الشاشة	A speaker pointing at a drawing of a network on the screen
+متحدث على المنصة، من بين الجمهور	A speaker at the podium, seen from the audience
+الجمهور بالقاعة، ووحدة تصوّر المسرح بموبايلها	The audience in the hall, and one person filming the stage with a phone
+المسرح والشاشة الچبيرة من نص القاعة	The stage and the big screen from the middle of the hall
+صورة من المهرجان	A photo from the festival
+مهرجان مطوري الذكاء الاصطناعي	AI Developers Festival
+بمهرجان 2026:	At the 2026 festival:
+سجّلوا	registered
+حوالي	about
+حضروا	attended
+محافظة	governorates
+جامعة	universities
+انزل وشوف	Scroll to explore
+يوم كامل	A full day
+للذكاء الاصطناعي	for AI
+مهرجان 2026 جمع ناس من 25 جامعة، بورشتين، وجلستين حواريتين، ومعرض مشاريع.	The 2026 festival brought together people from 25 universities, with two workshops, two panel discussions and a project exhibition.
+تعرّف على المتحدثين	Meet the speakers
+أخبار المهرجان أول بأول	The latest festival news
+صور من المهرجان، وتعريف بالمتحدثين والشركاء، وشرح أفكار الذكاء الاصطناعي، كلها على إنستغرام ولينكدإن.	Festival photos, introductions to speakers and partners, and AI ideas explained, all on Instagram and LinkedIn.
+مهرجان 2026 بالأرقام	The 2026 festival in numbers
+شخص سجّلوا	people registered
+حضروا يوم المهرجان تقريباً	attended on the day, approximately
+متحدث ومحاور	speakers and moderators
+متطوع	volunteers
+شنو صار بمهرجان 2026؟	What happened at the 2026 festival?
+، قاعة المؤتمرات بجامعة الفارابي ببغداد.	, the conference hall at Al-Farabi University in Baghdad.
+معرض المشاريع	Project exhibition
+من داخل القاعة	Inside the hall
+تجي بسؤال، وترجع بفكرة	Come with a question, leave with an idea
+بمهرجان 2026، الطلاب گعدوا يمّ المهندسين، والروبوتات وگفت گدام المسرح. وأحلى السوالف صارت بين المحاضرات.	At the 2026 festival, students sat next to engineers and robots stood in front of the stage. The best conversations happened between the talks.
+الجهات اللي رعت مهرجان 2026 واللي اشتغلت حتى يصير.	The organisations that sponsored the 2026 festival and worked to make it happen.
+متحدث على المسرح، وشعارات الرعاة على الشاشة وراه	A speaker on stage, with the sponsors' logos on the screen behind
+الرعاة والشركاء | مهرجان مطوري الذكاء الاصطناعي	Sponsors and Partners | AI DevFest
+منو وگف ويا المهرجان؟	Who supported the festival?
+الجهات اللي رعت مهرجان 2026، واللي اشتغلت حتى يصير.	The organisations that sponsored the 2026 festival and worked to make it happen.
+الرعاة	Sponsors
+جامعة الفارابي	Al-Farabi University
+رعت المهرجان، واستضافته بقاعتها.	Sponsored the festival and hosted it in its hall.
+سيپار	Sippar
+منظمة لتطوير الاقتصاد الرقمي والتنمية المستدامة.	An organisation for developing the digital economy and sustainable development.
+المركز الوطني للذكاء الاصطناعي	National Center for Artificial Intelligence
+تابع لمكتب رئيس مجلس الوزراء.	Part of the Prime Minister's Office.
+تحب توگف ويا المهرجان؟	Would you like to support the festival?
+إذا عندك شركة أو جامعة أو فريق، راسل المهرجان وگول شنو تحب تقدّم للمطورين.	If you have a company, a university or a team, message the festival and say what you would like to offer developers.
+راسل المهرجان على لينكدإن	Message the festival on LinkedIn
+أو على إنستغرام	Or on Instagram
+الجامعات المشاركة	Participating universities
+الجامعة المستنصرية	Mustansiriyah University
+جامعة بغداد	University of Baghdad
+جامعة النهرين	Al-Nahrain University
+الجامعة التكنولوجية	University of Technology
+الجامعة العراقية	Al-Iraqia University
+الجامعة التقنية الوسطى	Middle Technical University
+جامعة الكرخ للعلوم	Al-Karkh University of Science
+جامعة كربلاء	University of Kerbala
+الجامعة الأمريكية في العراق - بغداد	American University of Iraq - Baghdad
+جامعة البيان	Al-Bayan University
+جامعة أوروك	Uruk University
+جامعة الإسراء	Al-Esraa University
+جامعة آشور	Ashur University
+جامعة الشعب	Al-Shaab University
+جامعة الإمام جعفر الصادق	Imam Ja'afar Al-Sadiq University
+جامعة المأمون	Al-Mamoon University
+جامعة النخبة	Al-Nukhba University
+كلية الإمام الكاظم	Imam Al-Kadhum College
+كلية المنصور الجامعة	Al-Mansour University College
+كلية ابن خلدون الجامعة	Ibn Khaldun University College
+جامعة الشيخ الطوسي	Al-Shaikh Al-Tusi University
+كلية أصول العلم الجامعة	Osol Al-Elm University College
+المتحدثين والمحاورين بمهرجان مطوري الذكاء الاصطناعي 2026.	Speakers and moderators at the 2026 AI Developers Festival.
+متحدث واگف على مسرح مهرجان 2026	A speaker standing on stage at the 2026 festival
+المتحدثين | مهرجان مطوري الذكاء الاصطناعي	Speakers | AI DevFest
+اللي حچوا على المسرح	The people who spoke on stage
+كل متحدث ومحاور، ويا السنة واليوم والساعة اللي شارك بيها.	Every speaker and moderator, with the year, day and time they took part.
+قاعة المؤتمرات بجامعة الفارابي ببغداد	The conference hall at Al-Farabi University in Baghdad
+د. رغد الشابندر، د. ضياء جاسم، د. أياد مراد الطخاخ، د. وجدي صادق، د. مازن الحكيم	Dr. Raghad Al-Shabandar, Dr. Dhiya Jasim, Dr. Ayad Murad Al-Takhakh, Dr. Wajdi Sadiq, Dr. Mazin Al-Hakeem
+محمد العزاوي، أحمد الحنكاوي، أحمد كريم، طه زيد البياتي، عبدالرحمن فيصل	Mohammed Al-Azzawi, Ahmed Al-Hankawi, Ahmed Kareem, Taha Zaid Al-Bayati, Abdulrahman Faisal
+ورشة، من 9:30 إلى 10:30 الصبح.	Workshop, from 9:30 to 10:30 in the morning.
+جلسة حوارية، من 10:30 إلى 11:30 الصبح.	Panel discussion, from 10:30 to 11:30 in the morning.
+ورشة، من 12:00 إلى 1:00 الظهر.	Workshop, from 12:00 to 1:00 in the afternoon.
+جلسة حوارية، من 1:00 إلى 2:00 الظهر.	Panel discussion, from 1:00 to 2:00 in the afternoon.
+افتح صفحة 2027	Open the 2027 page
+متطوعين مهرجان مطوري الذكاء الاصطناعي 2026.	Volunteers of the 2026 AI Developers Festival.
+اكتب الاسم	Type a name
+المتطوعين | مهرجان مطوري الذكاء الاصطناعي	Volunteers | AI DevFest
+اشتغلوا حتى يصير مهرجان 2026.	They worked to make the 2026 festival happen.
+المتطوعين	Volunteers
+دوّر على متطوع	Find a volunteer
+الاسم	Name
+ارجع للمؤسسين	Back to the founders
+سجل مهرجان مطوري الذكاء الاصطناعي، سنة بسنة: شنو صار، ومنو حچى، وشنو انشرح.	The record of the AI Developers Festival, year by year: what happened, who spoke and what was explained.
+السنوات | مهرجان مطوري الذكاء الاصطناعي	Years | AI DevFest
+كل سنة وسالفتها	Every year has its story
+هنا محفوظ شنو صار بكل مهرجان: الورشات، والجلسات، والناس اللي حچوا.	A record of what happened at every festival: the workshops, the panels and the people who spoke.
+أول مهرجان لمطوري الذكاء الاصطناعي بالعراق، بقاعة المؤتمرات بجامعة الفارابي ببغداد.	Iraq's first festival for AI developers, in the conference hall at Al-Farabi University in Baghdad.
+شوف سنة 2026 كلها	See all of 2026
+تواصل	Contact
+تواصل | مهرجان مطوري الذكاء الاصطناعي	Contact us | AI DevFest
+طرق التواصل ويا مهرجان مطوري الذكاء الاصطناعي.	How to contact the AI Developers Festival.
+صحن اتصالات كبير يباوع على سما مليانة نجوم	A large communications dish facing a sky full of stars
+تواصل ويا المهرجان	Contact us
+عندك سؤال أو فكرة أو تحب تشارك؟ اكتب رسالة، أو راسل المهرجان على صفحاته.	Have a question or an idea, or want to take part? Write a message, or reach the festival on its pages.
+اكتب رسالة	Write a message
+الاستمارة تحتاج JavaScript. راسل المهرجان على إنستغرام أو لينكدإن.	The form needs JavaScript. Message the festival on Instagram or LinkedIn.
+الاسم الكامل	Full name
+البريد الإلكتروني	Email address
+الرسالة	Message
+دز الرسالة	Send message
+© مهرجان مطوري الذكاء الاصطناعي. كل الحقوق محفوظة.	© AI Developers Festival. All rights reserved.

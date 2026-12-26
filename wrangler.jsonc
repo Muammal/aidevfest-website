@@ -1,0 +1,6 @@
+{
+  // Cloudflare reads this file. "name" must be the same as the project name on Cloudflare.
+  "name": "aidevfest-website",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
