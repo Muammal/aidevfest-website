@@ -10,6 +10,9 @@
   tabs.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
   tabs.addEventListener('wheel', e => e.stopPropagation(), { passive: true });
   addEventListener('keydown', e => { if (e.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') { set(false); button.focus(); } });
-  wide.addEventListener('change', () => set(false));
+  // the Arabic tab bar starts with 2027 so it stands farthest right. Read as a list, it belongs at the end
+  const [last, before] = en ? [] : tabs.children;
+  const order = () => { if (!last) return; wide.matches ? tabs.prepend(last, before) : tabs.append(before, last); };
+  order(); wide.addEventListener('change', () => { set(false); order(); });
   addEventListener('pageshow', e => { if (e.persisted) set(false); });
 }

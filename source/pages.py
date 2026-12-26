@@ -26,7 +26,7 @@ def header(cur=''):
 </header>'''
 FOOT=f'''<footer>
   <a href="index.html"><img src="logo/mark_paper_transparent.svg" alt="مهرجان مطوري الذكاء الاصطناعي، الصفحة الرئيسية" width="88" height="88" loading="lazy"></a>
-  <ul>{"".join(f'<li><a href="{u}">{t}</a></li>' for u,t in NAV)}</ul>
+  <ul>{"".join(f'<li><a href="{u}">{t}</a></li>' for u,t in NAV[2:]+NAV[1::-1])}</ul>
   <div class="socs"><a href="{IG}">إنستغرام</a><a href="{LI}">لينكدإن</a></div>
   <p class="rights">© مهرجان مطوري الذكاء الاصطناعي. كل الحقوق محفوظة.</p>
 </footer>'''
@@ -489,7 +489,10 @@ wr('menu.js','''// On phones the tabs open from one button. Escape, a link, or t
   tabs.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
   tabs.addEventListener('wheel', e => e.stopPropagation(), { passive: true });
   addEventListener('keydown', e => { if (e.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') { set(false); button.focus(); } });
-  wide.addEventListener('change', () => set(false));
+  // the Arabic tab bar starts with 2027 so it stands farthest right. Read as a list, it belongs at the end
+  const [last, before] = en ? [] : tabs.children;
+  const order = () => { if (!last) return; wide.matches ? tabs.prepend(last, before) : tabs.append(before, last); };
+  order(); wide.addEventListener('change', () => { set(false); order(); });
   addEventListener('pageshow', e => { if (e.persisted) set(false); });
 }
 ''')
