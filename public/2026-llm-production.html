@@ -12,18 +12,20 @@
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="styles.css">
 <script src="page.js" defer></script>
+<script src="menu.js" defer></script>
 </head>
 <body class="inner">
 <a class="skip" href="#main">روح للمحتوى</a>
 <header>
   <a href="index.html"><img src="logo/mark_paper_transparent.svg" width="62" height="62" alt="مهرجان مطوري الذكاء الاصطناعي، الصفحة الرئيسية"></a>
-  <nav aria-label="صفحات الموقع"><a href="2027.html">2027</a><a href="contact.html">تواصل</a><a href="years.html" aria-current="true">السنوات</a><a href="speakers.html">المتحدثين</a><a href="partners.html">الشركاء</a><a href="founders.html">المؤسسين</a></nav>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="tabs">القائمة</button>
+  <nav id="tabs" aria-label="صفحات الموقع"><a href="2027.html">2027</a><a href="contact.html">تواصل</a><a href="years.html" aria-current="true">السنوات</a><a href="speakers.html">المتحدثين</a><a href="partners.html">الشركاء</a><a href="founders.html">المؤسسين</a></nav>
   <a class="lang" href="2026-llm-production-en.html" lang="en" dir="ltr" hreflang="en">English</a>
 </header>
 <main id="main">
 <section class="flat split lead">
   <div class="words"><h1>النماذج اللغوية الضخمة في الإنتاج</h1><p class="when">ورشة <a href="2026.html">بمهرجان 2026</a>، <time datetime="2026-04-04">4/4/2026</time>، من 12:00 إلى 1:00 الظهر.</p><div class="by face"><picture class="card"><source type="image/avif" srcset="photos/speaker-yousif-480.avif 480w, photos/speaker-yousif-960.avif 960w" sizes="9rem"><source type="image/webp" srcset="photos/speaker-yousif-480.webp 480w, photos/speaker-yousif-960.webp 960w" sizes="9rem"><img src="photos/speaker-yousif-480.webp" alt="يوسف الصفار" width="960" height="1200" loading="lazy" decoding="async"></picture><div><h2>يوسف الصفار</h2><p><bdi lang="en" dir="ltr">Senior Data Scientist, NBI</bdi></p></div></div></div>
-  <figure class="tall"><video src="photos/speaker-silhouette.mp4" poster="photos/speaker-silhouette.webp" width="608" height="1080" muted loop playsinline preload="none" aria-label="المتحدث گدام شاشة عنوانها: شنو هي المتجهات، وليش مهمة؟"></video><button class="btn quiet" type="button" aria-pressed="false">وقّف الحركة</button></figure>
+  <figure class="tall"><video src="photos/speaker-silhouette.mp4" poster="photos/speaker-silhouette.webp" width="608" height="1080" muted loop playsinline preload="none" aria-label="المتحدث گدام شاشة عنوانها: شنو هي المتجهات، وليش مهمة؟"></video></figure>
 </section>
 <section class="flat paper split">
   <div class="words"><h2>شلون يعرف معلومات شركتك؟</h2><p>الطريقة اسمها <bdi lang="en" dir="ltr">Retrieval Augmented Generation</bdi>: قبل لا يجاوب، يدوّر.</p><ol class="steps"><li><h3>السؤال يصير أرقام</h3><p>نموذج يحوّل الكلام إلى قائمة أرقام تمثّل معناه.</p></li><li><h3>الأرقام تتقارن</h3><p>النظام يقيس شگد السؤال قريب من كل مقطع مخزون عنده.</p></li><li><h3>الأقرب يطلع أول</h3><p>ياخذ المقاطع اللي معناها أقرب للسؤال.</p></li><li><h3>النموذج يجاوب منها</h3><p>فيعتمد على معلوماتك، مو بس على اللي تعلّمه قبل.</p></li></ol></div>

@@ -1,14 +1,14 @@
 // 2027. Nothing is decided yet, so the letters cannot make up their mind, the robot keeps looking around,
-// and a light follows the pointer or the finger. One button stops everything.
+// and a light follows the pointer or the finger. People who ask their device for less motion get a still page.
 {
-  const box = document.querySelector('.tbd'), sky = box.querySelector('.scape'), lamp = box.querySelector('.lamp'), flap = box.querySelector('.flap'), button = box.querySelector('.quiet');
+  const box = document.querySelector('.tbd'), sky = box.querySelector('.scape'), lamp = box.querySelector('.lamp'), flap = box.querySelector('.flap');
   const calm = matchMedia('(prefers-reduced-motion: reduce)'), tall = matchMedia('(max-aspect-ratio: 1/1)');
-  if (calm.matches) button.remove();
+  if (calm.matches) {}
   else document.fonts.ready.then(start);
 
   function start() {
-    let stopped = false, seen = true, video = null, frame = 0, timer = 0;
-    const on = () => !stopped && seen && !document.hidden;
+    let seen = true, video = null, frame = 0, timer = 0;
+    const on = () => seen && !document.hidden;
 
     // ---- letters. Each keeps its own width, so nothing around it moves. Screen readers get the plain words
     const words = document.createElement('span'); words.textContent = 'TO BE DECIDED'; words.className = 'sr';
@@ -22,7 +22,7 @@
     { const f = size(), w = cells.map(i => i.getBoundingClientRect().width / f); cells.forEach((i, k) => { i.style.width = w[k].toFixed(3) + 'em'; }); }
     const other = () => 'ABCDEFGHJKLNOPRSTUVXYZ0123456789?'[Math.random() * 33 | 0];
     const put = (i, c) => { i.textContent = c; i.classList.remove('turn'); void i.offsetWidth; i.classList.add('turn'); };
-    const spin = (i, n, wait) => { let k = 0; const step = () => { if (stopped) { i.textContent = i.dataset.c; return; } put(i, k++ < n ? other() : i.dataset.c); if (k <= n) setTimeout(step, 75 + k * 9); }; setTimeout(step, wait); };
+    const spin = (i, n, wait) => { let k = 0; const step = () => { put(i, k++ < n ? other() : i.dataset.c); if (k <= n) setTimeout(step, 75 + k * 9); }; setTimeout(step, wait); };
     cells.forEach((i, k) => spin(i, 6 + k, 120 + k * 45));
     // later, now and then, one letter changes its mind and comes back
     const doubt = () => { timer = setTimeout(() => { if (on()) spin(cells[Math.random() * cells.length | 0], 5, 0); doubt(); }, 1500 + Math.random() * 1700); };
@@ -59,7 +59,6 @@
     function run() { if (video) on() ? video.play().catch(() => {}) : video.pause(); if (on() && !frame) frame = requestAnimationFrame(draw); }
     new IntersectionObserver(([e]) => { seen = e.isIntersecting; run(); }).observe(box);
     document.addEventListener('visibilitychange', run);
-    button.addEventListener('click', () => { stopped = !stopped; button.setAttribute('aria-pressed', stopped); button.textContent = document.documentElement.lang === 'en' ? (stopped ? 'Start motion' : 'Stop motion') : (stopped ? 'شغّل الحركة' : 'وقّف الحركة'); run(); });
     document.readyState === 'complete' ? robot() : addEventListener('load', robot, { once: true }); run();
   }
 }

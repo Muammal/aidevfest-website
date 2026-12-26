@@ -11,13 +11,15 @@
 <link rel="preload" href="fonts/lalezar-la.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="styles.css">
+<script src="menu.js" defer></script>
 </head>
 <body class="inner">
 <a class="skip" href="#main">Skip to content</a>
 <header>
   <a href="index-en.html"><img src="logo/mark_paper_transparent.svg" width="62" height="62" alt="AI DevFest, home page"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="tabs">Menu</button>
   <a class="lang" href="founders.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>
-  <nav aria-label="Site pages"><a href="years-en.html">Years</a><a href="speakers-en.html">Speakers</a><a href="partners-en.html">Partners</a><a href="founders-en.html" aria-current="true">Founders</a><a href="contact-en.html">Contact</a><a href="2027-en.html">2027</a></nav>
+  <nav id="tabs" aria-label="Site pages"><a href="years-en.html">Years</a><a href="speakers-en.html">Speakers</a><a href="partners-en.html">Partners</a><a href="founders-en.html" aria-current="true">Founders</a><a href="contact-en.html">Contact</a><a href="2027-en.html">2027</a></nav>
 </header>
 <main id="main">
 <section class="hero night">

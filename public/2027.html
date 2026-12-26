@@ -11,12 +11,14 @@
 <link rel="preload" href="fonts/lalezar-ar.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="styles.css">
+<script src="menu.js" defer></script>
 </head>
 <body class="inner">
 <a class="skip" href="#main">روح للمحتوى</a>
 <header>
   <a href="index.html"><img src="logo/mark_paper_transparent.svg" width="62" height="62" alt="مهرجان مطوري الذكاء الاصطناعي، الصفحة الرئيسية"></a>
-  <nav aria-label="صفحات الموقع"><a href="2027.html" aria-current="true">2027</a><a href="contact.html">تواصل</a><a href="years.html">السنوات</a><a href="speakers.html">المتحدثين</a><a href="partners.html">الشركاء</a><a href="founders.html">المؤسسين</a></nav>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="tabs">القائمة</button>
+  <nav id="tabs" aria-label="صفحات الموقع"><a href="2027.html" aria-current="true">2027</a><a href="contact.html">تواصل</a><a href="years.html">السنوات</a><a href="speakers.html">المتحدثين</a><a href="partners.html">الشركاء</a><a href="founders.html">المؤسسين</a></nav>
   <a class="lang" href="2027-en.html" lang="en" dir="ltr" hreflang="en">English</a>
 </header>
 <main id="main">
@@ -24,7 +26,6 @@
   <div class="scape"><picture><source type="image/avif" media="(max-aspect-ratio: 1/1)" srcset="media/rover-tall-720.avif 720w, media/rover-tall-1080.avif 1080w, media/rover-tall-1440.avif 1440w" sizes="max(100vw, 57svh)"><source type="image/webp" media="(max-aspect-ratio: 1/1)" srcset="media/rover-tall-720.webp 720w, media/rover-tall-1080.webp 1080w, media/rover-tall-1440.webp 1440w" sizes="max(100vw, 57svh)"><source type="image/avif"  srcset="media/rover-wide-1280.avif 1280w, media/rover-wide-1920.avif 1920w, media/rover-wide-2560.avif 2560w, media/rover-wide-3840.avif 3840w" sizes="max(100vw, 178svh)"><source type="image/webp"  srcset="media/rover-wide-1280.webp 1280w, media/rover-wide-1920.webp 1920w, media/rover-wide-2560.webp 2560w, media/rover-wide-3840.webp 3840w" sizes="max(100vw, 178svh)"><img src="media/rover-wide-1920.jpg" alt="روبوت من روبوتات الفضاء يباوع حواليه، ووراه سما مليانة نجوم" width="3840" height="2160" fetchpriority="high"></picture></div>
   <div class="lamp" aria-hidden="true"></div>
   <div class="words"><h1>مهرجان 2027</h1><p class="flap" lang="en" dir="ltr">TO BE<br>DECIDED</p><a class="btn" href="2026.html">شوف مهرجان 2026</a></div>
-  <button class="btn quiet" type="button" aria-pressed="false">وقّف الحركة</button>
 </section>
 <script src="later.js" defer></script>
 </main>

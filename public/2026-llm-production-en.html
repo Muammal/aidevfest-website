@@ -12,18 +12,20 @@
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="styles.css">
 <script src="page.js" defer></script>
+<script src="menu.js" defer></script>
 </head>
 <body class="inner">
 <a class="skip" href="#main">Skip to content</a>
 <header>
   <a href="index-en.html"><img src="logo/mark_paper_transparent.svg" width="62" height="62" alt="AI DevFest, home page"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="tabs">Menu</button>
   <a class="lang" href="2026-llm-production.html" lang="ar" dir="rtl" hreflang="ar">العربية</a>
-  <nav aria-label="Site pages"><a href="years-en.html" aria-current="true">Years</a><a href="speakers-en.html">Speakers</a><a href="partners-en.html">Partners</a><a href="founders-en.html">Founders</a><a href="contact-en.html">Contact</a><a href="2027-en.html">2027</a></nav>
+  <nav id="tabs" aria-label="Site pages"><a href="years-en.html" aria-current="true">Years</a><a href="speakers-en.html">Speakers</a><a href="partners-en.html">Partners</a><a href="founders-en.html">Founders</a><a href="contact-en.html">Contact</a><a href="2027-en.html">2027</a></nav>
 </header>
 <main id="main">
 <section class="flat split lead">
   <div class="words"><h1>Large Language Models in Production</h1><p class="when">Workshop <a href="2026-en.html">at the 2026 festival</a>, <time datetime="2026-04-04">4/4/2026</time>, from 12:00 to 1:00 in the afternoon.</p><div class="by face"><picture class="card"><source type="image/avif" srcset="photos/speaker-yousif-480.avif 480w, photos/speaker-yousif-960.avif 960w" sizes="9rem"><source type="image/webp" srcset="photos/speaker-yousif-480.webp 480w, photos/speaker-yousif-960.webp 960w" sizes="9rem"><img src="photos/speaker-yousif-480.webp" alt="Yousif Al-Saffar" width="960" height="1200" loading="lazy" decoding="async"></picture><div><h2>Yousif <span class="nb">Al-Saffar</span></h2><p><bdi lang="en" dir="ltr">Senior Data Scientist, NBI</bdi></p></div></div></div>
-  <figure class="tall"><video src="photos/speaker-silhouette.mp4" poster="photos/speaker-silhouette.webp" width="608" height="1080" muted loop playsinline preload="none" aria-label="The speaker in front of a screen titled: What are vectors, and why do they matter?"></video><button class="btn quiet" type="button" aria-pressed="false">Stop motion</button></figure>
+  <figure class="tall"><video src="photos/speaker-silhouette.mp4" poster="photos/speaker-silhouette.webp" width="608" height="1080" muted loop playsinline preload="none" aria-label="The speaker in front of a screen titled: What are vectors, and why do they matter?"></video></figure>
 </section>
 <section class="flat paper split">
   <div class="words"><h2>How does it know about your company?</h2><p>The method is called <bdi lang="en" dir="ltr">Retrieval Augmented Generation</bdi>: before it answers, it searches.</p><ol class="steps"><li><h3>The question becomes numbers</h3><p>A model turns the words into a list of numbers that represents their meaning.</p></li><li><h3>The numbers are compared</h3><p>The system measures how close the question is to every passage it has stored.</p></li><li><h3>The closest comes first</h3><p>It takes the passages whose meaning is closest to the question.</p></li><li><h3>The model answers from them</h3><p>So it relies on your information, not only on what it learned before.</p></li></ol></div>

@@ -12,18 +12,20 @@
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="styles.css">
 <script src="page.js" defer></script>
+<script src="menu.js" defer></script>
 </head>
 <body class="inner">
 <a class="skip" href="#main">روح للمحتوى</a>
 <header>
   <a href="index.html"><img src="logo/mark_paper_transparent.svg" width="62" height="62" alt="مهرجان مطوري الذكاء الاصطناعي، الصفحة الرئيسية"></a>
-  <nav aria-label="صفحات الموقع"><a href="2027.html">2027</a><a href="contact.html">تواصل</a><a href="years.html" aria-current="true">السنوات</a><a href="speakers.html">المتحدثين</a><a href="partners.html">الشركاء</a><a href="founders.html">المؤسسين</a></nav>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="tabs">القائمة</button>
+  <nav id="tabs" aria-label="صفحات الموقع"><a href="2027.html">2027</a><a href="contact.html">تواصل</a><a href="years.html" aria-current="true">السنوات</a><a href="speakers.html">المتحدثين</a><a href="partners.html">الشركاء</a><a href="founders.html">المؤسسين</a></nav>
   <a class="lang" href="2026-llm-intro-en.html" lang="en" dir="ltr" hreflang="en">English</a>
 </header>
 <main id="main">
 <section class="flat split lead">
   <div class="words"><h1>مقدمة إلى النماذج اللغوية الضخمة</h1><p class="when">ورشة <a href="2026.html">بمهرجان 2026</a>، <time datetime="2026-04-04">4/4/2026</time>، من 9:30 إلى 10:30 الصبح.</p><div class="by face"><picture class="card"><source type="image/avif" srcset="photos/speaker-abdulbaqi-480.avif 480w, photos/speaker-abdulbaqi-960.avif 960w" sizes="9rem"><source type="image/webp" srcset="photos/speaker-abdulbaqi-480.webp 480w, photos/speaker-abdulbaqi-960.webp 960w" sizes="9rem"><img src="photos/speaker-abdulbaqi-480.webp" alt="عبدالباقي ضياء" width="960" height="1200" loading="lazy" decoding="async"></picture><div><h2>عبدالباقي ضياء</h2><p><bdi lang="en" dir="ltr">Data Scientist and AI Specialist</bdi></p></div></div></div>
-  <figure class="tall"><video src="photos/workshop-rnn.mp4" poster="photos/workshop-rnn.webp" width="720" height="1280" muted loop playsinline preload="none" aria-label="المتحدث من ورا، يشرح شريحة عن قراءة الجملة كلمة كلمة"></video><button class="btn quiet" type="button" aria-pressed="false">وقّف الحركة</button></figure>
+  <figure class="tall"><video src="photos/workshop-rnn.mp4" poster="photos/workshop-rnn.webp" width="720" height="1280" muted loop playsinline preload="none" aria-label="المتحدث من ورا، يشرح شريحة عن قراءة الجملة كلمة كلمة"></video></figure>
 </section>
 <section class="flat paper">
   <h2>علي راح ياكل شنو؟</h2>

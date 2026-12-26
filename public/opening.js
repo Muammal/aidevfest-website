@@ -3,10 +3,10 @@
 (() => {
   const trip = document.querySelector('.trip');
   const screens = [...trip.querySelectorAll('.space-screen')], scenes = [...trip.querySelectorAll('.scene')];
-  const button = trip.querySelector('.still'), calm = matchMedia('(prefers-reduced-motion: reduce)');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)');
   const net = navigator.connection || {}, portrait = matchMedia('(max-aspect-ratio: 1/1)');
   const mayMove = () => !calm.matches && !net.saveData && !/2g|3g/.test(net.effectiveType || '');
-  let now = 0, stopped = false, near = new Set([0]), codec = null, started = false;
+  let now = 0, near = new Set([0]), codec = null, started = false;
 
   function show(i) {
     now = i; document.documentElement.classList.add('moving');
@@ -55,14 +55,14 @@
   // the clip in the middle, and any clip whose screen has started to come in, are moving. The rest wait
   function play() {
     scenes.forEach((s, k) => {
-      const want = !stopped && started && !document.hidden && trip.dataset.on !== '0' && (k === now || near.has(k));
+      const want = started && !document.hidden && trip.dataset.on !== '0' && (k === now || near.has(k));
       const v = want ? clip(k) : s.querySelector('video'); if (!v) return;
       if (want) v.paused && v.play().catch(() => {}); else if (!v.paused) v.pause();
     });
   }
   // fetch the next screen's clip, then the one before, each after the current one can play through
   function ready() {
-    if (!started || stopped) return;
+    if (!started) return;
     for (const k of [now, now + 1, now - 1, now + 2]) { const v = clip(k); if (v && v.readyState < 4) return; }
   }
 
@@ -120,11 +120,6 @@
   new IntersectionObserver(([e]) => { trip.dataset.on = e.isIntersecting ? '1' : '0'; play(); }).observe(trip);
   document.addEventListener('visibilitychange', play);
 
-  addEventListener('motion', e => { if (e.detail !== stopped) button.click(); });
-  button.addEventListener('click', () => {
-    stopped = !stopped; dispatchEvent(new CustomEvent('motion', { detail: stopped })); button.setAttribute('aria-pressed', stopped); button.textContent = document.documentElement.lang === 'en' ? (stopped ? 'Start motion' : 'Stop motion') : (stopped ? 'شغّل الحركة' : 'وقّف الحركة');
-    play(); ready();
-  });
   function begin() {
     // all stills first, then the clips
     scenes.forEach(s => { s.classList.add('wanted'); s.querySelector('img').loading = 'eager'; });
