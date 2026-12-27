@@ -287,9 +287,9 @@ def universities(): return f'''
 </section>'''
 def org(n,name,role,w,h,lang=''):
     nm=f'<bdi lang="en">{name}</bdi>' if lang else name
-    return f'''    <li><div class="logo"><img src="photos/partner-{n}.webp" alt="" width="{w}" height="{h}" loading="lazy"></div><div><h3>{nm}</h3>{f"<p>{role}</p>" if role else ""}</div></li>'''
-# facts from the company's own site, hinka.ai
-HINKA='منصة عراقية تجاوب على أسئلة القانون بالذكاء الاصطناعي.</p><p>تغطي القوانين الاتحادية وقوانين إقليم كردستان، وتجاوب بالعربي والكردي والإنگليزي، ويا ذكر المصدر.</p><p>مؤسسها أحمد الحنكاوي شارك بجلسة <a href="2026-private-sector.html">الذكاء الاصطناعي في القطاع الخاص</a> بمهرجان 2026.</p><p><a href="https://hinka.ai/">موقع المنصة</a>'
+    return f'''    <li><div class="logo"><img src="photos/partner-{n}.webp" alt="" width="{w}" height="{h}" loading="lazy"></div><div><h3><a href="{ORG[n]}">{nm}</a></h3>{f"<p>{role}</p>" if role else ""}</div></li>'''
+# each organisation's own page. The national centre's site and Sippar's site did not work when checked, so those two use their Facebook pages
+ORG={'farabi':'https://alfarabiuc.edu.iq/','sippar':'https://www.facebook.com/sipparngoiq/','hinka':'https://www.linkedin.com/company/hinkaai/','national-center':'https://www.facebook.com/natinoal.ai.center/','makers':'https://www.linkedin.com/company/makersofbaghdad/','iot-kids':'https://www.linkedin.com/company/iotkids/'}
 page('partners.html','الرعاة والشركاء','الجهات اللي رعت مهرجان 2026 واللي اشتغلت حتى يصير.',f'''<section class="hero screen">
   {pic('stage-from-seats','متحدث على المسرح، وشعارات الرعاة على الشاشة وراه','(max-aspect-ratio: 16/9) 178vh, 100vw',True)}
   <div class="words"><h1>منو وگف ويا المهرجان؟</h1><p>الجهات اللي رعت مهرجان 2026، واللي اشتغلت حتى يصير.</p></div>
@@ -299,7 +299,7 @@ page('partners.html','الرعاة والشركاء','الجهات اللي رع
   <ul class="orgs">
 {org('farabi','جامعة الفارابي','رعت المهرجان، واستضافته بقاعتها.',283,295)}
 {org('sippar','سيپار','منظمة لتطوير الاقتصاد الرقمي والتنمية المستدامة.',306,300)}
-{org('hinka','Hinka',HINKA,495,152,'en')}
+{org('hinka','Hinka','منصة عراقية تجاوب على أسئلة القانون بالذكاء الاصطناعي.',495,152,'en')}
   </ul>
 </section>
 <section class="flat sky">
@@ -541,7 +541,7 @@ html:has(.inner) { scroll-snap-type: none; }
 .unis { --n: 6; --g: clamp(1.25rem, 3vw, 3.5rem); list-style: none; margin: clamp(2.5rem, 5vw, 5rem) 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(2.5rem, 4vw, 4.5rem) var(--g); }
 .unis li { width: calc((100% - (var(--n) - 1) * var(--g)) / var(--n) - .1px); text-align: center; } .unis img { display: block; margin-inline: auto; width: auto; max-width: 100%; height: clamp(5.5rem, 8vw, 9rem); object-fit: contain; mix-blend-mode: multiply; } .unis p { margin: 1rem 0 0; font-size: 1rem; line-height: 1.5; }
 @media (max-width: 1000px) { .unis { --n: 4; } } @media (max-width: 620px) { .unis { --n: 3; --g: 1rem; } .unis p { font-size: .875rem; } }
-.orgs { list-style: none; margin: clamp(2.5rem, 5vw, 5rem) 0 0; padding: 0; } .orgs h3 { font-size: clamp(1.9rem, 4vw, 4rem); } .orgs p + p { margin-block-start: .6rem; } .orgs p a { display: inline; min-height: 0; padding-block: .3rem; } .orgs p > a:only-child { padding-block: .6rem; } @media (max-width: 820px) { .orgs:not(.three) li:has(p + p) { align-items: start; } .orgs li:has(p + p) .logo { height: 3.2rem; } }
+.orgs { list-style: none; margin: clamp(2.5rem, 5vw, 5rem) 0 0; padding: 0; } .orgs h3 { font-size: clamp(1.9rem, 4vw, 4rem); } .orgs li { position: relative; } .orgs h3 a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .22em; border: 0; color: inherit; } .orgs h3 a::after { content: ""; position: absolute; inset: 0; } .orgs h3 a:focus-visible { outline: none; } .orgs h3 a:focus-visible::after { outline: 3px solid currentColor; outline-offset: 4px; } .orgs .logo { transition: transform .18s ease-out; } @media (hover: hover) { .orgs li:hover h3 a { text-decoration-thickness: 4px; } .orgs li:hover .logo { transform: scale(1.04); } } @media (prefers-reduced-motion: reduce) { .orgs .logo { transition: none; } .orgs li:hover .logo { transform: none; } }
 .orgs:not(.three) li { display: grid; grid-template-columns: clamp(7.5rem, 22vw, 20rem) 1fr; gap: clamp(1.25rem, 5vw, 6rem); align-items: center; padding-block: clamp(1.5rem, 3vw, 3rem); border-block-start: 2px solid color-mix(in srgb, var(--ink) 22%, transparent); }
 .orgs .logo { position: relative; height: clamp(6.5rem, 12vw, 11rem); } .orgs img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .three { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; } .three .logo { margin-block-end: 1.5rem; } .three img { object-position: right center; } .three h3 { font-size: clamp(1.7rem, 2.6vw, 2.7rem); }

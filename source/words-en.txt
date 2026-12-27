@@ -276,7 +276,3 @@
 القائمة	Menu
 تيليگرام	Telegram
 منصة عراقية تجاوب على أسئلة القانون بالذكاء الاصطناعي.	An Iraqi platform that uses AI to answer questions about the law.
-تغطي القوانين الاتحادية وقوانين إقليم كردستان، وتجاوب بالعربي والكردي والإنگليزي، ويا ذكر المصدر.	It covers federal law and Kurdistan Region law, and answers in Arabic, Kurdish and English with its sources.
-موقع المنصة	Visit the platform
-مؤسسها أحمد الحنكاوي شارك بجلسة	Its founder, Ahmed Al-Hankawi, spoke on the panel
-بمهرجان 2026.	at the 2026 festival.
