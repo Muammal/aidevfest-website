@@ -3,13 +3,17 @@ D=sys.argv[1]
 rd=lambda f:open(f'{D}/{f}',encoding='utf8').read()
 import os
 base=lambda f:open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'base',f),encoding='utf8').read()
+SHOW_UNIVERSITIES=False # True brings back the participating universities at the end of the partners page (their logos, photos/uni-*.webp, must be put back in the public folder too)
 SHOW_VOLUNTEERS=False # True brings back the button on the founders page (the page itself is always built, but only uploaded when True)
 def wr(f,s):
+    if '<!--universities-->' in s: s=s.replace('<!--universities-->',universities() if SHOW_UNIVERSITIES else '')
     if f.endswith('.html'): s=s.replace('<!--volunteers-->','<a class="btn small" href="volunteers.html">تعرّف على المتطوعين</a>' if SHOW_VOLUNTEERS else '')
     if f.endswith('.html'):
         if 'menu.js' not in s: s=s.replace('</head>','<script src="menu.js" defer></script>\n</head>',1)
         if TG not in s: s=re.sub(r'(<a[^>]*href="'+re.escape(LI)+r'"[^>]*>.*?</a>)',lambda m:m[1]+f'<a href="{TG}">تيليگرام</a>',s,flags=re.S)
         for u,g in SOC.items(): s=re.sub(r'<a[^>]*href="'+re.escape(u)+r'"[^>]*>(?!<svg).*?</a>',lambda m:f'<a class="soc" href="{u}" aria-label="{g[0]}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{g[1]}"/></svg></a>',s,flags=re.S)
+        # logos beside a button stay together as one group, so none is left alone on a line
+        s=re.sub(r'(<a class="btn"[^>]*>[^<]*</a>)((?:<a class="soc".*?</a>)+)',r'\1<div class="socs">\2</div>',s)
         s=re.sub(r'\.\s*(</h[1-6]>)',r'\1',s)
     open(f'{D}/{f}','w',encoding='utf8',newline='\n').write(s)
 IG='https://www.instagram.com/aidevfest/';LI='https://www.linkedin.com/company/aidevfest/';TG='https://t.me/AiDevFest'
@@ -276,9 +280,16 @@ page('2026-private-sector.html','جلسة: الذكاء الاصطناعي في 
 # ---------- partners
 UNIS=[('mustansiriyah', 'الجامعة المستنصرية', 420, 419), ('baghdad', 'جامعة بغداد', 420, 420), ('nahrain', 'جامعة النهرين', 249, 294), ('technology', 'الجامعة التكنولوجية', 210, 210), ('iraqia', 'الجامعة العراقية', 281, 308), ('mtu', 'الجامعة التقنية الوسطى', 420, 414), ('karkh', 'جامعة الكرخ للعلوم', 219, 202), ('karbala', 'جامعة كربلاء', 325, 420), ('farabi', 'جامعة الفارابي', 420, 420), ('auib', 'الجامعة الأمريكية في العراق - بغداد', 320, 320), ('bayan', 'جامعة البيان', 310, 310), ('uruk', 'جامعة أوروك', 420, 377), ('esraa', 'جامعة الإسراء', 420, 417), ('ashur', 'جامعة آشور', 247, 247), ('shaab', 'جامعة الشعب', 257, 238), ('sadiq', 'جامعة الإمام جعفر الصادق', 420, 420), ('mamoon', 'جامعة المأمون', 420, 419), ('nukhba', 'جامعة النخبة', 420, 273), ('kadhum', 'كلية الإمام الكاظم', 344, 394), ('mansour', 'كلية المنصور الجامعة', 268, 344), ('khaldun', 'كلية ابن خلدون الجامعة', 420, 416), ('toosi', 'جامعة الشيخ الطوسي', 154, 156), ('osool', 'كلية أصول العلم الجامعة', 152, 154)]
 def unis(): return '<ul class="unis">'+''.join(f'<li><img src="photos/uni-{k}.webp" alt="" width="{w}" height="{h}" loading="lazy" decoding="async"><p>{n}</p></li>' for k,n,w,h in UNIS)+'</ul>'
+def universities(): return f'''
+<section class="flat paper">
+  <h2>الجامعات المشاركة</h2>
+  {unis()}
+</section>'''
 def org(n,name,role,w,h,lang=''):
     nm=f'<bdi lang="en">{name}</bdi>' if lang else name
     return f'''    <li><div class="logo"><img src="photos/partner-{n}.webp" alt="" width="{w}" height="{h}" loading="lazy"></div><div><h3>{nm}</h3>{f"<p>{role}</p>" if role else ""}</div></li>'''
+# facts from the company's own site, hinka.ai
+HINKA='منصة عراقية تجاوب على أسئلة القانون بالذكاء الاصطناعي.</p><p>تغطي القوانين الاتحادية وقوانين إقليم كردستان، وتجاوب بالعربي والكردي والإنگليزي، ويا ذكر المصدر.</p><p>مؤسسها أحمد الحنكاوي شارك بجلسة <a href="2026-private-sector.html">الذكاء الاصطناعي في القطاع الخاص</a> بمهرجان 2026.</p><p><a href="https://hinka.ai/">موقع المنصة</a>'
 page('partners.html','الرعاة والشركاء','الجهات اللي رعت مهرجان 2026 واللي اشتغلت حتى يصير.',f'''<section class="hero screen">
   {pic('stage-from-seats','متحدث على المسرح، وشعارات الرعاة على الشاشة وراه','(max-aspect-ratio: 16/9) 178vh, 100vw',True)}
   <div class="words"><h1>منو وگف ويا المهرجان؟</h1><p>الجهات اللي رعت مهرجان 2026، واللي اشتغلت حتى يصير.</p></div>
@@ -288,7 +299,7 @@ page('partners.html','الرعاة والشركاء','الجهات اللي رع
   <ul class="orgs">
 {org('farabi','جامعة الفارابي','رعت المهرجان، واستضافته بقاعتها.',283,295)}
 {org('sippar','سيپار','منظمة لتطوير الاقتصاد الرقمي والتنمية المستدامة.',306,300)}
-{org('hinka','Hinka','',495,152,'en')}
+{org('hinka','Hinka',HINKA,495,152,'en')}
   </ul>
 </section>
 <section class="flat sky">
@@ -303,11 +314,7 @@ page('partners.html','الرعاة والشركاء','الجهات اللي رع
   <h2>تحب توگف ويا المهرجان؟</h2>
   <p>إذا عندك شركة أو جامعة أو فريق، راسل المهرجان وگول شنو تحب تقدّم للمطورين.</p>
   <div class="go"><a class="btn" href="contact.html">تواصل ويا المهرجان</a><a href="{IG}">إنستغرام</a><a href="{LI}">لينكدإن</a></div>
-</section>
-<section class="flat paper">
-  <h2>الجامعات المشاركة</h2>
-  {unis()}
-</section>''')
+</section><!--universities-->''')
 
 # ---------- founders
 F=[('muammal','مؤمل عباس فاضل','مؤسس ومنظّم'),('mohammed','محمد نافع ناظم','مؤسس ومنظّم'),('ayham','أيهم حامد نافع','مؤسس ومنظّم')]
@@ -534,7 +541,7 @@ html:has(.inner) { scroll-snap-type: none; }
 .unis { --n: 6; --g: clamp(1.25rem, 3vw, 3.5rem); list-style: none; margin: clamp(2.5rem, 5vw, 5rem) 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(2.5rem, 4vw, 4.5rem) var(--g); }
 .unis li { width: calc((100% - (var(--n) - 1) * var(--g)) / var(--n) - .1px); text-align: center; } .unis img { display: block; margin-inline: auto; width: auto; max-width: 100%; height: clamp(5.5rem, 8vw, 9rem); object-fit: contain; mix-blend-mode: multiply; } .unis p { margin: 1rem 0 0; font-size: 1rem; line-height: 1.5; }
 @media (max-width: 1000px) { .unis { --n: 4; } } @media (max-width: 620px) { .unis { --n: 3; --g: 1rem; } .unis p { font-size: .875rem; } }
-.orgs { list-style: none; margin: clamp(2.5rem, 5vw, 5rem) 0 0; padding: 0; } .orgs h3 { font-size: clamp(1.9rem, 4vw, 4rem); }
+.orgs { list-style: none; margin: clamp(2.5rem, 5vw, 5rem) 0 0; padding: 0; } .orgs h3 { font-size: clamp(1.9rem, 4vw, 4rem); } .orgs p + p { margin-block-start: .6rem; } .orgs p a { display: inline; min-height: 0; padding-block: .3rem; } .orgs p > a:only-child { padding-block: .6rem; } @media (max-width: 820px) { .orgs:not(.three) li:has(p + p) { align-items: start; } .orgs li:has(p + p) .logo { height: 3.2rem; } }
 .orgs:not(.three) li { display: grid; grid-template-columns: clamp(7.5rem, 22vw, 20rem) 1fr; gap: clamp(1.25rem, 5vw, 6rem); align-items: center; padding-block: clamp(1.5rem, 3vw, 3rem); border-block-start: 2px solid color-mix(in srgb, var(--ink) 22%, transparent); }
 .orgs .logo { position: relative; height: clamp(6.5rem, 12vw, 11rem); } .orgs img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .three { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: start; } .three .logo { margin-block-end: 1.5rem; } .three img { object-position: right center; } .three h3 { font-size: clamp(1.7rem, 2.6vw, 2.7rem); }
